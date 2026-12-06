@@ -170,6 +170,8 @@ details[open] summary { margin-bottom: 2px; }
   .games { grid-template-columns: repeat(2, 1fr); }
   .grid-2 { grid-template-columns: 1fr; }
   .nav-links a { padding: 6px 8px; font-size: 13px; }
+  /* En teléfonos el menú queda en Soporte + idioma; lo demás está en el pie. */
+  .nav-links a:not(.lang):not([href$="support.html"]) { display: none; }
   .hero { padding-top: 44px; }
   section { padding: 44px 0; }
 }
