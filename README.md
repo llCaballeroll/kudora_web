@@ -11,7 +11,7 @@ Kudora (rediseño de dic 2026): juegos de fiesta para 1 a 4 personas **a la vez*
 - Imágenes:
   - `assets/img/`: íconos (180, 32, 192, 512) y `og-image.jpg` (1200×630), desde `assets/icon/icon.png` del proyecto de la app.
   - `assets/games/<id>.webp`: tarjetas de los 18 minijuegos (340×260), desde `build/cards/` del proyecto (`flutter test tool/render_icon_test.dart`).
-  - `assets/shots/<en|es>/`: capturas JPG de 600 px, desde `capturas/ios-iphone-6.9/<en-US|es-MX>/`. `08-collection.jpg` va recortada (solo la parte de arriba) y no sale en la galería ni en el press kit.
+  - `assets/shots/<en|es>/`: capturas JPG de 600 px, desde `capturas/ios-iphone-6.9/<en-US|es-MX>/`. `08-collection.jpg` va recortada (solo la parte de arriba, para la sección del vestidor); en el ZIP del press kit va completa.
   - `assets/presskit/`: ícono 1024 y ZIP con capturas completas (sin la 08), tarjetas PNG de 680×520 e ícono.
 
 ## Cómo se generan las páginas
